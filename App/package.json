@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "dotenv": "^17.2.2",
-    "express": "^4.17.1"
+    "express": "^4.22.1"
   },
   "devDependencies": {
     "cross-env": "^10.0.0",
